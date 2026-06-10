@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fitform | Sistema de User Journeys</title>
+    <link rel="stylesheet" href="journey_styles.css">
+</head>
+<body>
+    <div class="progress-bar" id="progressBar"></div>
+
+    <nav class="nav-bar" id="navbar">
+        <div class="nav-inner">
+            <img src="../Linea grafica/Fitform Logo.png" alt="Fitform Logo" class="nav-logo" onerror="this.src='https://github.com/ryandoelsol/fitform/blob/Imagenes/FITFORMLOGO.png?raw=true'">
+            <div class="nav-links">
+                <a href="#hero" class="active">Inicio</a>
+                <a href="#segmentos">Segmentos</a>
+                <a href="#journey">Journey Completo</a>
+                <a href="#flujos">Flujos CRM</a>
+                <a href="#kpis">KPIs & Principios</a>
+            </div>
+            <button class="nav-menu-btn" id="menuBtn">☰</button>
+        </div>
+    </nav>
+
+    <div class="mobile-nav" id="mobileNav">
+        <button class="mobile-nav-close" id="mobileNavClose">✕</button>
+        <a href="#hero">Inicio</a>
+        <a href="#segmentos">Segmentos</a>
+        <a href="#journey">Journey Completo</a>
+        <a href="#flujos">Flujos CRM</a>
+        <a href="#kpis">KPIs & Principios</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content reveal">
+            <div class="hero-badge">
+                <span class="dot"></span>
+                <span>Estrategia de Conversión</span>
+            </div>
+            <h1>Fitform <br><span class="gradient">User Journeys</span></h1>
+            <p>Sistema Completo de Growth Marketing y CRM Automation. Una experiencia inmersiva diseñada para conectar, convertir y retener a nuestra comunidad premium.</p>
+            <a href="#segmentos" class="cta-btn">Explorar el Sistema</a>
+        </div>
+        <div style="position:absolute; bottom: 40px; width: 100%; text-align: center;" class="reveal">
+            <div class="scroll-indicator">
+                <span>Scroll para explorar</span>
+                <span>↓</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- 1. SEGMENTACIÓN -->
+    <section class="section" id="segmentos">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-number">01</div>
+                <h2 class="section-title">Segmentación <br>de Usuarios</h2>
+                <p class="section-subtitle">El sistema opera con tres ejes superpuestos: nivel de intención, etapa del funnel y comportamiento digital.</p>
+            </div>
+
+            <div class="segments-grid">
+                <div class="segment-card glass reveal">
+                    <div class="temp-indicator temp-cold">❄️</div>
+                    <h3>Frío · Explorador</h3>
+                    <p class="seg-subtitle">No conoce Fitform o llegó por primera vez</p>
+                    <ul class="seg-list">
+                        <li><strong>Motivación:</strong> Estilo de vida aspiracional, curiosidad.</li>
+                        <li><strong>Fricción:</strong> Miedo a sentirse fuera de lugar, precio, nivel de dificultad.</li>
+                        <li><strong>Acción CRM:</strong> Retargeting ads, popup de exit intent (Lead Magnet).</li>
+                    </ul>
+                </div>
+                <div class="segment-card glass reveal" style="transition-delay: 100ms;">
+                    <div class="temp-indicator temp-warm">🔥</div>
+                    <h3>Tibio · Considerando</h3>
+                    <p class="seg-subtitle">Visitó, consumió, se registró pero no compró</p>
+                    <ul class="seg-list">
+                        <li><strong>Motivación:</strong> Interés real, compara opciones, busca prueba.</li>
+                        <li><strong>Fricción:</strong> Compromiso a largo plazo, incertidumbre de la primera clase.</li>
+                        <li><strong>Acción CRM:</strong> Email nurture, urgencia de oferta, social proof.</li>
+                    </ul>
+                </div>
+                <div class="segment-card glass reveal" style="transition-delay: 200ms;">
+                    <div class="temp-indicator temp-hot">⚡</div>
+                    <h3>Caliente · Decisión</h3>
+                    <p class="seg-subtitle">Reservó clase o fue a su primera sesión</p>
+                    <ul class="seg-list">
+                        <li><strong>Motivación:</strong> Quiere continuar, busca la transformación y comunidad.</li>
+                        <li><strong>Fricción:</strong> Constancia, incompatibilidad de horarios, membresía mensual.</li>
+                        <li><strong>Acción CRM:</strong> Seguimiento post-clase (72h), oferta de paquete intro, WhatsApp.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. JOURNEY COMPLETO -->
+    <section class="section" id="journey">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-number">02</div>
+                <h2 class="section-title">Mapa General<br>del Journey</h2>
+                <p class="section-subtitle">Desde la primera visita hasta la consolidación como embajador Fitform.</p>
+            </div>
+
+            <div class="journey-flow reveal">
+                <!-- STEP 1 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot active">1</div>
+                        <div class="step-connector"></div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Descubrimiento</span>
+                        <h3>Primera Visita & Captación</h3>
+                        <p>El visitante llega al sitio y se le ofrece una propuesta de valor fuerte. Si intenta salir, se activa un popup con un Lead Magnet.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag web">Web Hero</span>
+                            <span class="ch-tag web">Exit Intent Popup</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>Objetivo:</strong> Capturar el email del visitante explorador pasivo a través de una "Guía de Pilates + 10% off".</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 2 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot">2</div>
+                        <div class="step-connector"></div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Nurture Frío</span>
+                        <h3>Secuencia de Bienvenida</h3>
+                        <p>Nutrición por email para usuarios que dejaron su correo pero no han reservado su clase.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag email">Email (Día 0, 2, 5)</span>
+                            <span class="ch-tag whatsapp">WhatsApp (Día 7)</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>Día 0:</strong> Entrega del Lead Magnet.<br>
+                                <strong>Día 2:</strong> Social proof y testimonios.<br>
+                                <strong>Día 5:</strong> Urgencia "Tu descuento vence en 48h".<br>
+                                <strong>Día 7:</strong> Contacto personal por WhatsApp.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 3 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot">3</div>
+                        <div class="step-connector"></div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Reserva</span>
+                        <h3>Preparación para Primera Clase</h3>
+                        <p>Acompañamiento desde la confirmación hasta horas antes del entrenamiento.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag email">Email (48h antes)</span>
+                            <span class="ch-tag sms">SMS (2h antes)</span>
+                            <span class="ch-tag whatsapp">WhatsApp</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>48h antes:</strong> Guía de qué esperar y cómo vestir.<br>
+                                <strong>2h antes:</strong> "Hoy es el día 🌿 Te esperamos a las [hora]".<br>
+                                <strong>No-show rescue:</strong> Si no asiste, mensaje de empatía para reagendar a los 30 min.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 4 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot">4</div>
+                        <div class="step-connector"></div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Post-Clase (Hot)</span>
+                        <h3>Las 72 Horas de Oro</h3>
+                        <p>El momento crítico para convertir la primera experiencia en un hábito mediante el paquete introductorio.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag email">Email (2h post)</span>
+                            <span class="ch-tag email">Email (48h post)</span>
+                            <span class="ch-tag call">Llamada (Día 3)</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>2h post:</strong> Gratitud y solicitud de feedback.<br>
+                                <strong>48h post:</strong> Oferta paquete 5 clases / 30 días.<br>
+                                <strong>Día 3 (Si no compra):</strong> Llamada consultiva de 5 minutos sobre sus objetivos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 5 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot">5</div>
+                        <div class="step-connector"></div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Retención</span>
+                        <h3>Conversión a Membresía Activa</h3>
+                        <p>Acompañamiento hacia el compromiso a largo plazo cuando está por terminar el paquete introductorio.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag email">Email (Exp-3d)</span>
+                            <span class="ch-tag whatsapp">WhatsApp (Exp-1d)</span>
+                            <span class="ch-tag call">Llamada Upgrade</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>3 días antes:</strong> Presentación clara de planes mensuales/anuales sin presión.<br>
+                                <strong>1 día antes:</strong> Asesoría vía WhatsApp.<br>
+                                <strong>Miembro Activo:</strong> Activación de programa de referidos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- STEP 6 -->
+                <div class="journey-step">
+                    <div class="step-line">
+                        <div class="step-dot">6</div>
+                    </div>
+                    <div class="step-card glass">
+                        <span class="tag">Win-Back</span>
+                        <h3>Reactivación de Dormidos</h3>
+                        <p>Estrategia de silencio y regreso para miembros inactivos por más de 14 días.</p>
+                        <div class="channel-tags">
+                            <span class="ch-tag email">Email (Día 14)</span>
+                            <span class="ch-tag whatsapp">WhatsApp (Día 21)</span>
+                            <span class="ch-tag sms">SMS (Día 30)</span>
+                        </div>
+                        <div class="step-details">
+                            <div class="step-details-inner tooltip-content">
+                                <p><strong>Día 14:</strong> "Te extrañamos" emocional.<br>
+                                <strong>Día 21:</strong> Regalo de clase si reserva en horario específico.<br>
+                                <strong>Día 30:</strong> Oferta agresiva 20% off válida por 72h.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. FLUJOS DE AUTOMATIZACIÓN -->
+    <section class="section" id="flujos">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-number">03</div>
+                <h2 class="section-title">Flujos CRM & <br>Automatización</h2>
+                <p class="section-subtitle">Arquitectura técnica implementada en bSport para guiar al usuario por los embudos.</p>
+            </div>
+
+            <div class="flow-card glass reveal">
+                <div class="flow-header">
+                    <h3>Flujo A: Recuperación (No Reservaron)</h3>
+                    <div class="flow-toggle">+</div>
+                </div>
+                <div class="flow-body">
+                    <div class="flow-steps">
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon" style="background: rgba(59,130,246,0.15); color: #60a5fa;">📥</div>
+                            <p><strong>Entrada:</strong> Deja email en popup.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">✉️</div>
+                            <p><strong>0 min:</strong> Email entrega Lead Magnet + Bienvenida.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">✉️</div>
+                            <p><strong>Día 2:</strong> Email Social Proof + Testimoniales.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">✉️</div>
+                            <p><strong>Día 5:</strong> Email Urgencia suave (Descuento vence en 48h).</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon" style="background: rgba(34,197,94,0.15); color: #4ade80;">💬</div>
+                            <p><strong>Día 7 (Si no reserva):</strong> WhatsApp mensaje personal de orientación.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">🏷️</div>
+                            <p><strong>Salida:</strong> Tag 'lead-frio-inactivo' y pausa de 21 días si no hay acción.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-card glass reveal" style="transition-delay: 100ms;">
+                <div class="flow-header">
+                    <h3>Flujo B: Onboarding (Nuevos Clientes)</h3>
+                    <div class="flow-toggle">+</div>
+                </div>
+                <div class="flow-body">
+                    <div class="flow-steps">
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon" style="background: rgba(168,85,247,0.15); color: #c084fc;">📅</div>
+                            <p><strong>Entrada:</strong> Confirma reserva de prueba.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">📱</div>
+                            <p><strong>Pre-clase:</strong> Secuencia de recordatorios 48h (Email) y 2h antes (SMS/WA).</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">⚠️</div>
+                            <p><strong>Si No asiste:</strong> WhatsApp de rescate a los 30 min ofreciendo reagendar.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">✉️</div>
+                            <p><strong>Si Asiste:</strong> Email 2h post-clase solicitando feedback. Email 48h con oferta paquete.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon" style="background: rgba(251,191,36,0.15); color: #fbbf24;">📞</div>
+                            <p><strong>Día 3:</strong> Llamada consultiva de 5 min si no compró paquete.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="flow-card glass reveal" style="transition-delay: 200ms;">
+                <div class="flow-header">
+                    <h3>Flujo C: Win-Back (Inactivos)</h3>
+                    <div class="flow-toggle">+</div>
+                </div>
+                <div class="flow-body">
+                    <div class="flow-steps">
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">💤</div>
+                            <p><strong>Entrada:</strong> Sin actividad +14 días o terminó paquete sin renovar.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">✉️</div>
+                            <p><strong>Día 8:</strong> Email "Te extrañamos", emocional y sin CTA de venta agresiva.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">💬</div>
+                            <p><strong>Día 15:</strong> WhatsApp de propuesta de clase específica + regalo.</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon">🔔</div>
+                            <p><strong>Día 21:</strong> Notificación Push con contenido de valor (Ej. Beneficios).</p>
+                        </div>
+                        <div class="flow-step-item">
+                            <div class="flow-step-icon" style="background: rgba(239,68,68,0.15); color: #f87171;">🎯</div>
+                            <p><strong>Día 30:</strong> Oferta Win-Back 20% off válida 72h vía SMS+Email.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. KPIS & PRINCIPIOS -->
+    <section class="section" id="kpis">
+        <div class="section-inner">
+            <div class="section-header reveal">
+                <div class="section-number">04</div>
+                <h2 class="section-title">KPIs & <br>Micro-interacciones</h2>
+                <p class="section-subtitle">Lo que no se mide no mejora. Pequeños detalles generan un impacto macro en la retención.</p>
+            </div>
+
+            <h3 style="font-family: 'Montserrat'; text-transform: uppercase; margin-bottom: 24px; color: var(--teal); font-size: 14px; letter-spacing: 0.1em;" class="reveal">Metas de Conversión</h3>
+            
+            <div class="kpi-grid mb-16 reveal">
+                <div class="kpi-card glass">
+                    <div class="kpi-value" data-target="4" data-suffix="%">>0%</div>
+                    <div class="kpi-label">Captura Leads</div>
+                    <div class="kpi-desc">Tasa opt-in popup</div>
+                </div>
+                <div class="kpi-card glass">
+                    <div class="kpi-value" data-target="18" data-suffix="%">>0%</div>
+                    <div class="kpi-label">Nurture a Reserva</div>
+                    <div class="kpi-desc">Conversión en 7 días</div>
+                </div>
+                <div class="kpi-card glass">
+                    <div class="kpi-value" data-target="78" data-suffix="%">>0%</div>
+                    <div class="kpi-label">Show Rate</div>
+                    <div class="kpi-desc">Asistencia a clase prueba</div>
+                </div>
+                <div class="kpi-card glass">
+                    <div class="kpi-value" data-target="35" data-suffix="%">>0%</div>
+                    <div class="kpi-label">Intro a Membresía</div>
+                    <div class="kpi-desc">Conversión al terminar pack</div>
+                </div>
+                <div class="kpi-card glass">
+                    <div class="kpi-value" data-target="8" data-prefix="<" data-suffix="%"><0%</div>
+                    <div class="kpi-label">Churn Mensual</div>
+                    <div class="kpi-desc">Retención de miembros</div>
+                </div>
+            </div>
+
+            <div style="margin-top: 60px;" class="reveal">
+                <h3 style="font-family: 'Montserrat'; text-transform: uppercase; margin-bottom: 24px; color: var(--teal); font-size: 14px; letter-spacing: 0.1em;">Micro-interacciones Web</h3>
+                <div class="micro-grid">
+                    <div class="micro-card glass">
+                        <div class="micro-icon">🔥</div>
+                        <h4>Contador de Cupos</h4>
+                        <p>Genera escasez real: "Solo 3 lugares disponibles hoy" en página de reserva.</p>
+                    </div>
+                    <div class="micro-card glass">
+                        <div class="micro-icon">🗓️</div>
+                        <h4>Selector Visual</h4>
+                        <p>Elimina fricción con calendario visual y disponibilidad en tiempo real.</p>
+                    </div>
+                    <div class="micro-card glass">
+                        <div class="micro-icon">💬</div>
+                        <h4>Chat Flotante</h4>
+                        <p>Atención humana accesible (WA) en toda la web para resolver dudas en el momento.</p>
+                    </div>
+                    <div class="micro-card glass">
+                        <div class="micro-icon">🛒</div>
+                        <h4>Carrito Abandonado</h4>
+                        <p>Email+WA automático si abandona el flujo de reserva (Recupera 15-20%).</p>
+                    </div>
+                </div>
+            </div>
+
+            <div style="margin-top: 80px;" class="reveal">
+                <h3 style="font-family: 'Montserrat'; text-transform: uppercase; margin-bottom: 24px; color: var(--teal); font-size: 14px; letter-spacing: 0.1em;">Principios Premium</h3>
+                <div class="principles-list">
+                    <div class="principle-card glass">
+                        <div class="principle-num">1</div>
+                        <div>
+                            <h4>Jamás enviar Spam</h4>
+                            <p>Cada mensaje tiene un propósito. No masivo. Si no añade valor, no se envía.</p>
+                        </div>
+                    </div>
+                    <div class="principle-card glass">
+                        <div class="principle-num">2</div>
+                        <div>
+                            <h4>Personalización Mínima</h4>
+                            <p>Nombre, mención del instructor o clase. No debe sentirse como plantilla.</p>
+                        </div>
+                    </div>
+                    <div class="principle-card glass">
+                        <div class="principle-num">3</div>
+                        <div>
+                            <h4>Tono Cálido, no informal</h4>
+                            <p>Premium. Alguien que se preocupa, no ventas. Emojis con moderación (1-2 en WA, 0 en Email).</p>
+                        </div>
+                    </div>
+                    <div class="principle-card glass">
+                        <div class="principle-num">4</div>
+                        <div>
+                            <h4>Silencio Estratégico</h4>
+                            <p>No contactar en >48h es elección, no error. Evita saturar al lead dormido.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer style="text-align: center; padding: 60px 24px; border-top: 1px solid rgba(255,255,255,0.05); margin-top: 40px;">
+        <img src="../Linea grafica/Fitform Logo.png" alt="Fitform" style="height: 20px; opacity: 0.3; margin-bottom: 20px;" onerror="this.src='https://github.com/ryandoelsol/fitform/blob/Imagenes/FITFORMLOGO.png?raw=true'">
+        <p style="font-size: 10px; color: rgba(255,255,255,0.2); text-transform: uppercase; letter-spacing: 0.2em; font-family: 'Montserrat';">Fitform Growth & Automation © 2026</p>
+    </footer>
+
+    <script src="journey_app.js"></script>
+</body>
+</html>
